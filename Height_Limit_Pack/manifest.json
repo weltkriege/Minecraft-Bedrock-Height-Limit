@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Height Limit Bypass",
+    "description": "Open Source at GitHub",
+    "uuid": "fbc03621-5965-4f58-ba43-af79948bf5d0",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "28942104-c741-4f5d-81c7-24239be16b8d",
+      "version": [1, 0, 0]
+    }
+  ]
+}
