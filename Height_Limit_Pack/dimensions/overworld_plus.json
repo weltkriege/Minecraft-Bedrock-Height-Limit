@@ -1,0 +1,21 @@
+{
+  "format_version": "1.19.0",
+  "minecraft:dimension": {
+    "description": {
+      "identifier": "custom:overworld_plus",
+      "has_skylight": true,
+      "ceiling": false,
+      "ultrawarm": false,
+      "natural": true
+    },
+    "components": {
+      "minecraft:dimension_bounds": {
+        "min": -64,
+        "max": 512
+      },
+      "minecraft:generation": {
+        "generator_type": "normal"
+      }
+    }
+  }
+}
